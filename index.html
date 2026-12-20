@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Kashish, My Love ❤️</title>
+
+  <!-- Elegant Romantic Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient Floating Hearts, Particles & Fireworks Canvas -->
+  <canvas id="heartsCanvas" aria-hidden="true"></canvas>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <!-- Soft Ambient Dreamy Orbs -->
+  <div class="ambient-orb orb-pink" aria-hidden="true"></div>
+  <div class="ambient-orb orb-lavender" aria-hidden="true"></div>
+  <div class="ambient-orb orb-rose" aria-hidden="true"></div>
+
+  <!-- Desktop Cursor Glow & Trail Container -->
+  <div id="cursorGlow" class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Floating Top Controls -->
+  <header class="top-controls">
+    <div class="love-badge">
+      <span class="badge-heart" aria-hidden="true">❤️</span>
+      <span>For Kashish</span>
+    </div>
+
+    <button
+      id="musicToggle"
+      class="music-btn"
+      type="button"
+      aria-label="Toggle romantic background music"
+      aria-pressed="false"
+    >
+      <span class="music-bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+      <span id="musicLabel">Play Music ♪</span>
+    </button>
+  </header>
+
+  <!-- Smooth Scroll Side Navigation (visible after opening) -->
+  <nav id="sideNav" class="side-nav" aria-label="Love letter sections">
+    <a href="#apology" class="nav-dot active" data-section="apology" aria-label="My Apology"></a>
+    <a href="#special" class="nav-dot" data-section="special" aria-label="Why You Are Special"></a>
+    <a href="#promises" class="nav-dot" data-section="promises" aria-label="My Promises"></a>
+    <a href="#interactive-love" class="nav-dot" data-section="interactive-love" aria-label="How Much You Mean To Me"></a>
+    <a href="#surprise" class="nav-dot" data-section="surprise" aria-label="A Little Surprise"></a>
+    <a href="#final" class="nav-dot" data-section="final" aria-label="Final Note"></a>
+  </nav>
+
+  <!-- 1. FULL-SCREEN OPENING PAGE -->
+  <section id="opening" class="opening-screen" aria-labelledby="openingTitle">
+    <div class="opening-backdrop" aria-hidden="true"></div>
+    <div class="opening-content">
+      <div class="wax-seal" aria-hidden="true">
+        <span>💌</span>
+      </div>
+      <p class="opening-kicker">A Digital Love Letter</p>
+      <h1 id="openingTitle" class="opening-title">Hey Kashish, My Love... ❤️</h1>
+      <p class="opening-subtitle">I made something special, just for you.</p>
+      <button id="openHeartBtn" class="glow-btn" type="button">
+        <span>Open My Heart ❤️</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- MAIN DIGITAL LOVE LETTER -->
+  <main id="mainLetter" class="main-letter is-locked">
+    <!-- 2. MY APOLOGY SECTION -->
+    <section id="apology" class="letter-section apology-section" aria-labelledby="apologyHeading">
+      <div class="container">
+        <div class="glass-letter reveal-on-scroll">
+          <span class="section-pill">From My Heart to Yours, Kashish</span>
+          <h2 id="apologyHeading" class="section-heading">
+            Kashish, I'm Really Sorry, My Love. 🥺❤️
+          </h2>
+
+          <div class="apology-paragraphs">
+            <p>
+              I know I may have hurt you, Kashish, and I am genuinely sorry for that.
+              I never want to be the reason behind your sadness.
+            </p>
+            <p>
+              I know that just saying sorry isn't enough. I understand that my actions
+              matter more than my words, and I want to show you through my efforts how
+              much you mean to me.
+            </p>
+            <p>
+              You are the biggest blessing in my life, Kashish. I feel incredibly lucky
+              to have you, and I never want you to feel that you are not loved, valued
+              or appreciated.
+            </p>
+            <p>
+              I'm sorry for the moments when I didn't understand you, when I didn't make
+              enough efforts, or when I failed to make you feel as special as you truly are.
+            </p>
+            <p>
+              I promise to keep trying, to understand you better, to listen more, and to
+              become a better person for us.
+            </p>
+            <p>
+              I want to make you happy, Kashish. I will give my best, not just today,
+              but every single day.
+            </p>
+            <p class="apology-closing">
+              I love you, Kashish, and I'm truly sorry. ❤️
+            </p>
+          </div>
+
+          <a href="#special" class="scroll-cue">
+            <span>Keep reading, Kashish</span>
+            <span class="arrow-down" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WHY YOU ARE SPECIAL TO ME -->
+    <section id="special" class="letter-section special-section" aria-labelledby="specialHeading">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-pill">Every Reason My Heart Chooses You</span>
+          <h2 id="specialHeading" class="section-heading">
+            Why You Are Special To Me, Kashish ❤️
+          </h2>
+          <p class="section-lead">
+            Whenever you doubt how deeply you are cherished, remember these truths about you.
+          </p>
+        </div>
+
+        <div class="special-grid">
+          <article class="special-card reveal-on-scroll">
+            <span class="card-heart" aria-hidden="true">🌸</span>
+            <p>You are my biggest blessing.</p>
+          </article>
+
+          <article class="special-card reveal-on-scroll">
+            <span class="card-heart" aria-hidden="true">✨</span>
+            <p>Your smile means everything to me.</p>
+          </article>
+
+          <article class="special-card reveal-on-scroll">
+            <span class="card-heart" aria-hidden="true">🌷</span>
+            <p>You make my ordinary days special.</p>
+          </article>
+
+          <article class="special-card reveal-on-scroll">
+            <span class="card-heart" aria-hidden="true">💖</span>
+            <p>You are someone I never want to lose.</p>
+          </article>
+
+          <article class="special-card reveal-on-scroll">
+            <span class="card-heart" aria-hidden="true">🫶</span>
+            <p>I am grateful to have you in my life.</p>
+          </article>
+
+          <article class="special-card reveal-on-scroll">
+            <span class="card-heart" aria-hidden="true">🌹</span>
+            <p>You deserve all the love and happiness in the world.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MY PROMISES TO YOU -->
+    <section id="promises" class="letter-section promises-section" aria-labelledby="promisesHeading">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-pill">My Commitment to You, Kashish</span>
+          <h2 id="promisesHeading" class="section-heading">
+            Things I Promise To Work On ❤️
+          </h2>
+          <p class="section-lead">
+            Words fade without effort—so here is what I promise to live by every day for us.
+          </p>
+        </div>
+
+        <ol class="promises-list">
+          <li class="promise-item reveal-promise">
+            <span class="promise-num">01</span>
+            <p>I will make more efforts to understand you.</p>
+          </li>
+          <li class="promise-item reveal-promise">
+            <span class="promise-num">02</span>
+            <p>I will listen to you and value your feelings.</p>
+          </li>
+          <li class="promise-item reveal-promise">
+            <span class="promise-num">03</span>
+            <p>I will never take your love and presence for granted.</p>
+          </li>
+          <li class="promise-item reveal-promise">
+            <span class="promise-num">04</span>
+            <p>I will try my best to make you smile.</p>
+          </li>
+          <li class="promise-item reveal-promise">
+            <span class="promise-num">05</span>
+            <p>I will communicate better instead of letting misunderstandings grow.</p>
+          </li>
+          <li class="promise-item reveal-promise">
+            <span class="promise-num">06</span>
+            <p>I will show my love through actions, not just words.</p>
+          </li>
+          <li class="promise-item reveal-promise">
+            <span class="promise-num">07</span>
+            <p>I will keep learning and growing for myself and for us.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. INTERACTIVE LOVE SECTION -->
+    <section
+      id="interactive-love"
+      class="letter-section interactive-section"
+      aria-labelledby="interactiveHeading"
+    >
+      <div class="container">
+        <div class="glass-letter center-box reveal-on-scroll">
+          <span class="section-pill">Tap With Your Heart, Kashish</span>
+          <h2 id="interactiveHeading" class="section-heading">
+            One Honest Question For You 💭❤️
+          </h2>
+
+          <button id="loveMeaningBtn" class="glow-btn glow-btn-soft" type="button">
+            Do You Know How Much You Mean To Me? ❤️
+          </button>
+
+          <div id="loveRevealBox" class="love-reveal-box" aria-live="polite">
+            <p>
+              More than words could ever explain, Kashish. You are my biggest blessing,
+              my happiness, and someone I am truly grateful for.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EXTRA SURPRISE SECTION -->
+    <section id="surprise" class="letter-section surprise-section" aria-labelledby="surpriseHeading">
+      <div class="container">
+        <div class="glass-letter center-box reveal-on-scroll">
+          <span class="section-pill">Just Because You Deserve To Smile</span>
+          <h2 id="surpriseHeading" class="section-heading">
+            Something Extra From Me, Kashish ✨
+          </h2>
+          <p class="section-lead">
+            I tucked one more heartfelt note away just for you. Ready to open it?
+          </p>
+
+          <button id="surpriseBtn" class="surprise-btn" type="button">
+            A Little Surprise For You 🎁
+          </button>
+
+          <div id="surpriseBox" class="surprise-box" aria-live="polite">
+            <div class="surprise-sparkles" aria-hidden="true">💐 ✨ 💌 ✨ 🌹</div>
+            <h3>For My Dearest Kashish ❤️</h3>
+            <p>
+              Close your eyes for a second and imagine the warmest, tightest hug from me.
+              You have a special place in my heart that nobody else could ever touch.
+              Whenever life feels heavy, Kashish, remember you have me—cheering for you,
+              holding you, and loving you endlessly.
+            </p>
+            <span class="coupon-pill">
+              Valid Forever: Unlimited Hugs, Ice Cream Dates &amp; Listening Ears for Kashish 🫂🍦
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FINAL EMOTIONAL MESSAGE -->
+    <section id="final" class="letter-section final-section" aria-labelledby="finalHeading">
+      <div class="container">
+        <div class="final-card reveal-on-scroll">
+          <div class="final-glow-heart" aria-hidden="true">❤️</div>
+          <h2 id="finalHeading" class="final-heading">
+            One Last Thing, Kashish... ❤️
+          </h2>
+
+          <div class="final-message">
+            <p>
+              You don't have to forget what happened just because I said sorry, Kashish.
+              I just want you to know that I genuinely regret hurting you.
+            </p>
+            <p>
+              You are the biggest blessing in my life. I am genuinely sorry, and I promise
+              to keep making efforts to understand you, love you better and make you happy.
+            </p>
+            <p>
+              I may not be perfect, but I will always try my best to become better for you
+              and for us. You deserve the best version of me, and I want to become that person.
+            </p>
+            <p>
+              Thank you for being the biggest blessing in my life, sweetheart.
+            </p>
+            <p class="final-love">
+              I love you so much, Kashish. ❤️
+            </p>
+          </div>
+
+          <p class="final-grateful">Forever Grateful To Have You. ❤️</p>
+          <p class="final-signature">Forever Yours ❤️</p>
+
+          <div class="final-actions">
+            <button id="sendLoveBackBtn" class="glow-btn" type="button">
+              Send Me a Hug Back, Kashish 🫂❤️
+            </button>
+            <button id="backToTopBtn" class="ghost-btn" type="button">
+              Read From the Top ↺
+            </button>
+          </div>
+
+          <p id="hugThanksMsg" class="hug-thanks" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
